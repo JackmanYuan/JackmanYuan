@@ -13,7 +13,7 @@ Research engineer working on 3D computer vision, visual localization, and point 
 ## Links
 
 - [LinkedIn](www.linkedin.com/in/cole-tzuchun-yuan)
-- [Bluesky](https://bsky.app/profile/tzuchun,bsky,social)
+- [Bluesky](https://bsky.app/profile/tzuchun.bsky.social)
 <!--
 
 ## Selected Projects
